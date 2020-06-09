@@ -1,10 +1,10 @@
-Day 1: June 8th 2019
- 
+# Day 1: June 8th 2019
+
 * Created group role
-  -Model Team: Kristen and Marco
-  -UI Team: Senyo and Deepal
-  -Project Management Team: Kristen and Deepak
-* Selected project - InstaGram clone (each member listed 4 options and the highest ranked option was selected)
+  * Model Team: Kristen and Marco
+  * UI Team: Senyo and Deepak
+  * Project Management Team: Kristen and Deepak
+* Selected project - **InstaGram** clone (each member listed 4 options and the highest ranked option was selected)
 * Listed out desired features 
   * add posts with picture and videos
   * add story (post and temp post)
