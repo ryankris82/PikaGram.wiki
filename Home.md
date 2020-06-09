@@ -10,14 +10,14 @@
 
 No.|Deepak|Kristen|Marco|Senyo|
 --|--|--|--|--|
-5|RobinHood- H|Indiegogo - 1|Genius- M|Instagram - L|
-4|MapMyRun - 2|Meetup- 2|Remember the Milk- L| Soundcloud - M|
-3|Brainscape- 3|OpenTable- 3|Instagram- L| AirBnB - H|
-2|TaskRabbit- 4|AirBnB- 4 |Poll Everywhere- L| Tumblr - L|
-1|Etsy- 5|Etsy- 5||Slack - M|
-     Instgram: 8
-     AirBnB: 5
-     Etsy: 2
+5|RobinHood- H|Indiegogo - H|Genius- M|Instagram - L|
+4|MapMyRun - H|Meetup- M|Remember the Milk- L| Soundcloud - M|
+3|Brainscape- M|OpenTable- H|Instagram- L| AirBnB - H|
+2|TaskRabbit- L|AirBnB- M |Poll Everywhere- L| Tumblr - L|
+1|Etsy- L|Etsy- L||Slack - M|
+     Instgram: 8 (L difficulty)
+     AirBnB: 5 (M/H difficulty)
+     Etsy: 2 (L difficulty)
 
 * Base Requirements (from a/A for Instagram)
   * Images
