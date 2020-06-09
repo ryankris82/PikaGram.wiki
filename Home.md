@@ -1,9 +1,17 @@
 # Day 1: June 8th 2020
 * Created group role
-  * Model Team: Kristen and Marco
+  * Model Team: Marco and Kristen
   * UI Team: Senyo and Deepak
   * Project Management Team: Kristen and Deepak
-* Selected project - **InstaGram** clone (each member listed 4 options and the highest ranked option was selected)
+* Selected project - **InstaGram** clone (each member listed 5 options (w/ H,L,M difficulty level) and the highest ranked option was selected)
+
+No.|Deepak|Kristen|Marco|Senyo|
+--|--|--|--|--|
+5|ww|ww|Genius- M|ww|
+4|ww|ww|Remember the Milk- L|ww|
+3|ww|ww|Instagram- L|ww|
+2|ww|ww|Poll Everywhere- L|ww|
+1|ww|ww||ww|
 * Listed out desired features 
   * add posts with picture and videos
   * add story (post and temp post)
