@@ -1,30 +1,48 @@
 # Day 1: June 8th 2020
 * Created group role
-  * Model Team: Marco and Kristen
-  * UI Team: Senyo and Deepak
+  * Backend Team: Marco and Kristen
+  * UI/UX Team: Senyo and Deepak
   * Project Management Team: Kristen and Deepak
+    * We will switch role half-way through for all members of the group to get an opportunity on the full stack.
+    * Agreed on a brief morning kick off meeting and an end of day recap meeting.
+    * Set up a Repo with a project for managing feature implementation and a wiki for documenting project progress
 * Selected project - **InstaGram** clone (each member listed 5 options (w/ H,L,M difficulty level) and the highest ranked option was selected)
 
 No.|Deepak|Kristen|Marco|Senyo|
 --|--|--|--|--|
-5|ww|ww|Genius- M|Instagram - L|
-4|ww|ww|Remember the Milk- L| Soundcloud - M|
-3|ww|ww|Instagram- L| AirBnB - H|
-2|ww|ww|Poll Everywhere- L| Tumblr - L|
-1|ww|ww||Slack - M|
-* Listed out desired features 
+5|RobinHood- H|Indiegogo - 1|Genius- M|Instagram - L|
+4|MapMyRun - 2|Meetup- 2|Remember the Milk- L| Soundcloud - M|
+3|Brainscape- 3|OpenTable- 3|Instagram- L| AirBnB - H|
+2|TaskRabbit- 4|AirBnB- 4 |Poll Everywhere- L| Tumblr - L|
+1|Etsy- 5|Etsy- 5||Slack - M|
+     Instgram: 8
+     Etsy: 2
+
+* Base Requirements (from a/A for Instagram)
+  * Images
+  * Likes
+  * Commenting on images
+  * Following & Photo feed
+  * Bonus: direct messaging
+  * Bonus: hashtags
+
+* Listed out desired features (from teeam discussion): 
   * add posts with picture and videos
-  * add story (post and temp post)
+     * (report, unfollow, got to a post, share, copy, embed, cancel, bookmark)
+     * @ # ❤️  in comments
+  * add story (post and temp post)- -users have stories indicated by highlighting of picture
   * able to follow other users
   * geotag photos
-  * search -- (posts # and @)
+  * search -- search bar should allows searching of users and hashtags....add keyword searching(words over a certain length added to an array for searching)
   * explore page
-  * notifications button with most recent updates
+  * notifications with most recent updates
   * profile page
+  * messaging - post, reply and edit
   * home page with all posts
-  * mobile responseive
-  * csrf for all posts
+  * mobile responsive
+  * csrf protection for all posts
   * demo user
   * add profiles of our team
   * add description of tech stack
-  * suggestions with number of people you are connected to
+  * friends suggestions with number of people you are connected to
+  * random/people to follow
