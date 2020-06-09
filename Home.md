@@ -7,11 +7,11 @@
 
 No.|Deepak|Kristen|Marco|Senyo|
 --|--|--|--|--|
-5|ww|ww|Genius- M|ww|
-4|ww|ww|Remember the Milk- L|ww|
-3|ww|ww|Instagram- L|ww|
-2|ww|ww|Poll Everywhere- L|ww|
-1|ww|ww||ww|
+5|ww|ww|Genius- M|Instagram - L|
+4|ww|ww|Remember the Milk- L| Soundcloud - M|
+3|ww|ww|Instagram- L| AirBnB - H|
+2|ww|ww|Poll Everywhere- L| Tumblr - L|
+1|ww|ww||Slack - M|
 * Listed out desired features 
   * add posts with picture and videos
   * add story (post and temp post)
