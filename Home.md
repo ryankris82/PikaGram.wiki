@@ -1,5 +1,4 @@
-# Day 1: June 8th 2019
-
+# Day 1: June 8th 2020
 * Created group role
   * Model Team: Kristen and Marco
   * UI Team: Senyo and Deepak
