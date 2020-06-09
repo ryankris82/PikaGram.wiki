@@ -16,6 +16,7 @@ No.|Deepak|Kristen|Marco|Senyo|
 2|TaskRabbit- 4|AirBnB- 4 |Poll Everywhere- L| Tumblr - L|
 1|Etsy- 5|Etsy- 5||Slack - M|
      Instgram: 8
+     AirBnB: 5
      Etsy: 2
 
 * Base Requirements (from a/A for Instagram)
