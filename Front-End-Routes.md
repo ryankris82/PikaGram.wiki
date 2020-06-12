@@ -6,7 +6,10 @@
   - ### Tech Stack Description (/tech-stack)
 
 - ## Home Page (/)
+  - ### Create (/create-post)
   - ### Post (post/postId)
+    - #### Delete (post/postId/delete)
+    - #### Edit (post/postId/edit)
   - ### Profile Page (/username)
     - #### Followers (/username/followers)
     - #### Following (/username/following)
