@@ -15,3 +15,4 @@
     - #### Following (/username/following)
     - #### Edit Profile (/username/edit-profile)
     - #### Change Password (/username/change-password)
+    - #### Delete Profile (/username/delete-profile)
