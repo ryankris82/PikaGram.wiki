@@ -1,0 +1,1 @@
+![schema](https://github.com/chaunceykm/PikaGram/blob/master/Pikagram%20Schema.png?raw=true)
